@@ -1,0 +1,26 @@
+{
+  "id": "stabilizer-renyi-entropy-schmidt-rank-seven",
+  "title": "Computational-Basis Optimality of Stabilizer Renyi Entropy at Schmidt Rank Seven",
+  "statement": "Let $n_A,n_B\\geq3$ be integers and set $N=n_A+n_B$. Consider the bipartite Hilbert space\n\n$$\\mathcal H_A\\otimes\\mathcal H_B=\\mathbb C^{2^{n_A}}\\otimes\\mathbb C^{2^{n_B}}.$$\n\nLet $\\mu_0\\geq\\mu_1\\geq\\cdots\\geq\\mu_6\\gt0$ be real Schmidt coefficients satisfying\n\n$$\\sum_{j=0}^{6}\\mu_j^2=1.$$\n\nDefine the ordered computational-basis representative\n\n$$|\\psi_{\\mathrm{CB}}\\rangle=\\sum_{j=0}^{6}\\mu_j|j\\rangle_A\\otimes|j\\rangle_B,$$\n\nwhere each computational-basis label is represented in binary on its respective subsystem.\n\nLet $\\mathcal P_N=\\{I,X,Y,Z\\}^{\\otimes N}$ denote the set of phase-free Pauli strings, where $I$ is the two-dimensional identity and $X,Y,Z$ are the standard Pauli matrices.\n\nFor every normalized pure state $|\\psi\\rangle$, define its stabilizer purity by\n\n$$F_2(\\psi)=2^{-N}\\sum_{P\\in\\mathcal P_N}|\\langle\\psi|P|\\psi\\rangle|^4.$$\n\nThe stabilizer Renyi-2 entropy is\n\n$$M_2(\\psi)=-\\log_2 F_2(\\psi).$$\n\nProve or disprove that for every admissible Schmidt spectrum, every pair of subsystem sizes, and all local unitaries\n\n$$U_A\\in U(2^{n_A}),\\qquad U_B\\in U(2^{n_B}),$$\n\nthe following inequality holds:\n\n$$F_2((U_A\\otimes U_B)\\psi_{\\mathrm{CB}})\\leq F_2(\\psi_{\\mathrm{CB}}).$$\n\nEquivalently,\n\n$$\\min_{U_A,U_B}M_2((U_A\\otimes U_B)\\psi_{\\mathrm{CB}})=M_2(\\psi_{\\mathrm{CB}}).$$\n\nA disproof must exhibit an admissible spectrum and local unitaries violating the stabilizer purity inequality.\n\nThis is the Schmidt rank-seven case of Conjecture 1 in Spectral geometry of nonlocal stabilizer entropy, and a focused unresolved subproblem of Open Quantum Problems E27.",
+  "why_open": "Sierant (arXiv:2609.13106v2, 14 September 2026) proves computational-basis optimality for dyadic-staircase Schmidt spectra and for states of Schmidt rank at most six. The rank-seven compression inequality is established, but the accompanying antisymmetric-sector overlap inequality is proved only up to rank six. Section VIII.2 identifies extending these inequalities as a remaining challenge. Liu and Cui (arXiv:2609.01993) establish local optimality and entropy bounds, rather than unrestricted global optimality. The November 2026 revision by Viscardi, Leone and Hamma solves an analogous problem for log-stabilizer fidelity, which is a different magic measure. No general rank-seven resolution was identified in the mathematical literature or formal proof repositories searched.",
+  "references": [
+    "https://arxiv.org/abs/2609.13106v2",
+    "https://arxiv.org/abs/2106.12587",
+    "https://arxiv.org/abs/2502.06393",
+    "https://arxiv.org/abs/2607.07808",
+    "https://arxiv.org/abs/2607.10714",
+    "https://arxiv.org/abs/2608.02745",
+    "https://arxiv.org/abs/2609.01993",
+    "https://arxiv.org/abs/2609.04119",
+    "https://openquantumproblems.com/p/E27"
+  ],
+  "fields": [
+    "Quantum Mechanics",
+    "Quantum Information",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "A Lean 4 proof must establish the stabilizer purity inequality for every normalized rank-seven Schmidt spectrum and all local unitaries, or certify an explicit counterexample. The formulation uses finite Pauli sums, complex matrices and polynomial inequalities. Numerical optimization, local optimality and results for other magic measures do not resolve the stated conjecture.",
+  "year": 2026,
+  "proposer": "ankitganatra7"
+}
