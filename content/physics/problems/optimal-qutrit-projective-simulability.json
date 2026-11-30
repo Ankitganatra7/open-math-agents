@@ -1,0 +1,32 @@
+{
+  "id": "optimal-qutrit-projective-simulability",
+  "title": "Optimal Projective-Simulability Threshold for Qutrit Measurements",
+  "statement": "Let $N\\geq1$ be an arbitrary integer and let $\\mathbf E=(E_1,\\ldots,E_N)$ be a positive operator-valued measure (POVM) on $\\mathbb C^3$. Thus $E_a$ are positive semidefinite complex $3\\times3$ matrices satisfying $\\sum_{a=1}^N E_a=I_3$.\n\nDefine the exact visibility constant\n\n$$c=\\frac{1+4\\cos(\\pi/9)}{6}.$$\n\nProve or disprove that every such POVM becomes projective-simulable at visibility $c$.\n\nExplicitly, prove that for every such POVM there exist a positive integer $L$, real weights $p_1,\\ldots,p_L\\geq0$ with $\\sum_{\\lambda=1}^L p_\\lambda=1$, and matrices $P_{a,\\lambda}$ such that\n\n$$P_{a,\\lambda}=P_{a,\\lambda}^{\\dagger}=P_{a,\\lambda}^2,$$\n\n$$P_{a,\\lambda}P_{b,\\lambda}=0\\quad(a\\neq b),$$\n\n$$\\sum_{a=1}^N P_{a,\\lambda}=I_3,$$\n\nand for every outcome $a$,\n\n$$cE_a+(1-c)\\frac{\\operatorname{Tr}(E_a)}{3}I_3=\\sum_{\\lambda=1}^L p_\\lambda P_{a,\\lambda}.$$\n\nZero projectors are permitted. All projective measurements act on the original three-dimensional Hilbert space, without additional quantum dimensions.\n\nThis is the universal lower-bound part of the conjectured optimality of the Hesse SIC-POVM among all qutrit POVMs, including noncovariant measurements.",
+  "why_open": "Cobucci et al. (arXiv:2508.03652, first posted in 2025 and published in Physical Review Letters 136, 060201 in 2026) presented numerical evidence supporting optimality of the Hesse SIC-POVM among qutrit measurements. A computer-assisted result by Wang, dated 27 November 2026, reports the conjectured threshold for Weyl–Heisenberg covariant qutrit POVMs and a matching upper bound for the Hesse SIC. However, the unrestricted lower bound over all qutrit POVMs remains open according to Open Quantum Problems N22. The proposed problem explicitly includes noncovariant measurements and does not ask for the already addressed special case.",
+  "references": [
+    "https://arxiv.org/abs/2508.03652",
+    "https://doi.org/10.1103/slt1-gfv6",
+    "https://open-quantum-problems.vercel.app/p/N22",
+    "https://doi.org/10.5281/zenodo.24594294",
+    "https://arxiv.org/abs/2501.09339",
+    "https://arxiv.org/abs/2511.04446"
+  ],
+  "fields": [
+    "Quantum Information",
+    "Quantum Mechanics",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "The problem is an exact finite-dimensional mathematical assertion involving Hermitian matrices, positive semidefiniteness, orthogonal projections, convex combinations and an explicitly defined real constant. A faithful Lean 4 proof of the universal assertion, or a formally verified counterexample, would settle the stated problem. Numerical simulations, floating-point optimization and proofs restricted to Weyl–Heisenberg covariant measurements do not establish the general conjecture.",
+  "authors": [
+    "Gabriele Cobucci",
+    "Raphael Brinster",
+    "Shishir Khandelwal",
+    "Hermann Kampermann",
+    "Dagmar Bruß",
+    "Nikolai Wyderka",
+    "Armin Tavakoli"
+  ],
+  "year": 2025,
+  "proposer": "ankitganatra7"
+}
