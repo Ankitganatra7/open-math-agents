@@ -1,0 +1,26 @@
+{
+  "id": "refined-bmv-general-lower-bound",
+  "title": "General Lower Bound of the Refined Bessis–Moussa–Villani Conjecture",
+  "statement": "Let $d,n,m$ be arbitrary positive integers and let $H,K\\in M_d(\\mathbb C)$ be Hermitian matrices. Set $A=e^H$ and $B=e^K$.\n\nLet $\\mathcal W_{n,m}(A,B)$ denote the set of formal words consisting of exactly $n$ copies of $A$ and $m$ copies of $B$, with each distinct ordering counted once.\n\nDefine\n\n$$\\mathcal A_{n,m}(A,B)=\\frac{1}{\\binom{n+m}{n}}\\sum_{W\\in\\mathcal W_{n,m}(A,B)}\\operatorname{Re}\\operatorname{Tr}(W).$$\n\nProve or disprove that, for every such choice of dimension, integers and Hermitian matrices,\n\n$$\\mathcal A_{n,m}(e^H,e^K)\\geq\\operatorname{Tr}(e^{nH+mK}).$$\n\nHere the exponential is the matrix exponential. This proposal concerns only the lower bound of the refined BMV conjecture, not its disproved upper bound.",
+  "why_open": "The original BMV conjecture was proved by Herbert Stahl in 2013. Daniel Hägele's refinement contains two separate inequalities. Cha and Lee (arXiv:2603.19927) disproved the upper inequality in 2026. Hägele (arXiv:2611.00129) reported proofs of several special cases of the lower inequality. Additional finite-word cases have subsequently been reported in the trureturing formal proof repository. However, the literature search did not identify a complete resolution of the lower inequality for arbitrary finite dimensions and arbitrary positive integers n and m. The question generalizes the Golden–Thompson inequality and is relevant to quantum statistical mechanics.",
+  "references": [
+    "https://oqp.iqoqi.oeaw.ac.at/refinement-of-the-bessis-moussa-villani-conjecture",
+    "https://arxiv.org/abs/math-ph/0210027",
+    "https://arxiv.org/abs/1107.4875",
+    "https://arxiv.org/abs/2603.19927",
+    "https://arxiv.org/abs/2611.00129",
+    "https://open-quantum-problems.vercel.app/p/M14",
+    "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Quantum/Analysis/RefinedBMVLowerBound.html"
+  ],
+  "fields": [
+    "Mathematical Physics",
+    "Quantum Mechanics",
+    "Statistical Mechanics"
+  ],
+  "verify": "lean",
+  "verify_note": "The proposed inequality is an exact mathematical statement involving finite-dimensional complex Hermitian matrices, matrix exponentials, traces and finite combinatorial sums. A faithful Lean 4 formalization and kernel-checked proof of the universal inequality or its negation would resolve the stated problem. Verification of isolated numerical examples or special cases alone would not settle the general conjecture.",
+  "authors": [
+    "Daniel Hägele"
+  ],
+  "proposer": "ankitganatra7"
+}
