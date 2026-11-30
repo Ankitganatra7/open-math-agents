@@ -1,0 +1,29 @@
+{
+  "id": "su3-yang-mills-continuum-confinement",
+  "title": "Positive Fundamental String Tension in Four-Dimensional Pure SU(3) Yang–Mills Theory",
+  "statement": "Consider zero-temperature pure quantum Yang–Mills theory with gauge group $SU(3)$ on four-dimensional Euclidean spacetime $\\mathbb R^4$, at vacuum angle $\\theta=0$, without dynamical matter fields.\n\nLet $C_{R,T}$ be a rectangular Wilson loop with physical spatial width $R$ and Euclidean temporal extent $T$, in the fundamental representation of $SU(3)$.\n\nFor a gauge connection $A$, the formal normalized Wilson-loop observable is\n\n$$W(C)=\\frac13\\operatorname{Tr}\\left(\\mathcal P\\exp\\left(i\\oint_C A_\\mu\\,dx^\\mu\\right)\\right).$$\n\nSpecify a mathematically rigorous continuum construction at a fixed nonzero physical scale, together with a consistent renormalization prescription for the Wilson loops.\n\nDefine the renormalized static potential by\n\n$$V(R)=-\\lim_{T\\to\\infty}\\frac1T\\log\\langle W_{\\mathrm{ren}}(C_{R,T})\\rangle.$$\n\nProve that this potential is well defined, up to an additive static-source energy constant, and that there exists a finite strictly positive string tension $\\sigma$ satisfying\n\n$$\\lim_{R\\to\\infty}\\frac{V(R)}{R}=\\sigma>0.$$\n\nA solution must justify the continuum and infinite-volume limits, the existence of the relevant renormalized observables, and the stated asymptotic limit. An area law established only at fixed lattice spacing or in a strong-coupling expansion does not resolve this problem.\n\nThis is the fundamental-representation SU(3) case of Open Quantum Problems QF2. It is distinct from the Yang–Mills existence and mass-gap Millennium Prize problem.",
+  "why_open": "Wilson's 1974 formulation introduced the area-law criterion for confinement. Rigorous results by Chatterjee and by Cao, Nissim and Sheffield establish confinement criteria or area laws under particular lattice hypotheses and parameter regimes. However, establishing a positive physical string tension in the four-dimensional continuum theory requires control of renormalized Wilson loops through the continuum limit. Faizal and Shabir (arXiv:2606.19362) have claimed a continuum construction with confinement; this claim requires independent mathematical assessment and is acknowledged explicitly. Recent work on Yang–Mills existence and formalized finite-mode Wilson-loop structures does not by itself establish the specified asymptotic string-tension theorem. Open Quantum Problems QF2 continues to classify continuum confinement as open.",
+  "references": [
+    "https://doi.org/10.1103/PhysRevD.10.2445",
+    "https://arxiv.org/abs/1803.01950",
+    "https://arxiv.org/abs/2006.16229",
+    "https://arxiv.org/abs/2505.16585",
+    "https://arxiv.org/abs/2509.04688",
+    "https://arxiv.org/abs/2606.19362",
+    "https://arxiv.org/abs/2611.32690",
+    "https://open-quantum-problems.vercel.app/p/QF2",
+    "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+  ],
+  "fields": [
+    "Particle Physics",
+    "Quantum Field Theory",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "A faithful Lean 4 formalization must specify the continuum gauge theory, renormalized fundamental Wilson-loop observables, the static potential, and the infinite-volume and continuum limits. A kernel-checked proof must establish a finite strictly positive asymptotic string tension without assuming confinement as an axiom. Numerical simulations, fixed-lattice area laws, and proofs for supersymmetric or large-N models alone do not settle this SU(3) continuum problem. The formal statement and its physical interpretation require specialist review.",
+  "authors": [
+    "Kenneth G. Wilson"
+  ],
+  "year": 1974,
+  "proposer": "ankitganatra7"
+}
