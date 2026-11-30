@@ -1,0 +1,26 @@
+{
+  "id": "two-qutrit-antisymmetric-distillable-entanglement",
+  "title": "Exact Distillable Entanglement of the Two-Qutrit Antisymmetric State",
+  "statement": "Let $\\mathcal H_A=\\mathcal H_B=\\mathbb C^3$ and let $F$ be the swap operator defined by $F(|i\\rangle\\otimes|j\\rangle)=|j\\rangle\\otimes|i\\rangle$.\n\nDefine the normalized antisymmetric density matrix\n\n$$\\rho_{\\mathrm{as}}=\\frac{I_9-F}{6}.$$\n\nLet $\\Phi_2=|\\phi_2\\rangle\\langle\\phi_2|$, where\n\n$$|\\phi_2\\rangle=\\frac{|00\\rangle+|11\\rangle}{\\sqrt2}.$$\n\nDefine the two-way LOCC distillable entanglement by\n\n$$E_D(\\rho_{\\mathrm{as}})=\\sup\\left\\{r\\geq0:\\exists(\\Lambda_n)_{n\\geq1},\\ \\Lambda_n\\in\\mathrm{LOCC},\\ \\lim_{n\\to\\infty}\\left\\|\\Lambda_n(\\rho_{\\mathrm{as}}^{\\otimes n})-\\Phi_2^{\\otimes\\lfloor rn\\rfloor}\\right\\|_1=0\\right\\}.$$\n\nHere LOCC consists of channels implementable by local quantum operations and two-way classical communication, with no preshared entanglement or quantum communication, and $\\|\\cdot\\|_1$ is the trace norm.\n\nDetermine $E_D(\\rho_{\\mathrm{as}})$ exactly.\n\nThe known bounds are\n\n$$\\frac13\\leq E_D(\\rho_{\\mathrm{as}})\\leq\\log_2(5/3).$$\n\nA complete solution must provide a rigorously achievable asymptotic LOCC rate and a matching converse bound valid for arbitrary admissible LOCC protocols.\n\nThe PPT-preserving relaxation, entanglement cost, one-copy distillability and numerical bounds alone do not resolve this problem.\n\nThis proposal concerns the $d=3$ case of Open Quantum Problems E17.",
+  "why_open": "The antisymmetric state is a fundamental example of irreversibility in quantum entanglement theory. Christandl, Schuch and Winter (arXiv:0910.4151, published in 2012) established asymptotic bounds but did not determine the exact LOCC distillation rate. Yura established the entanglement cost of the two-qutrit antisymmetric state, while Rains determined its distillable entanglement under the larger class of completely PPT-preserving operations. Recent work by Kondra et al. (arXiv:2607.27195) concerns strong-converse irreversibility, and Lami (arXiv:2610.12454) establishes further results for PPT distillation. Neither result was identified as determining the exact two-way LOCC rate for the normalized two-qutrit antisymmetric state. Open Quantum Problems E17 and the QIQCOP Zoo continue to classify this exact rate calculation as open.",
+  "references": [
+    "https://arxiv.org/abs/0910.4151",
+    "https://doi.org/10.1007/s00220-012-1446-7",
+    "https://arxiv.org/abs/quant-ph/0302163",
+    "https://arxiv.org/abs/quant-ph/0008047",
+    "https://arxiv.org/abs/quant-ph/0102117",
+    "https://arxiv.org/abs/1606.09421",
+    "https://arxiv.org/abs/2607.27195",
+    "https://arxiv.org/abs/2610.12454",
+    "https://open-quantum-problems.vercel.app/p/E17",
+    "https://qiqc-op.com/problem/op_09dc815c8a194fb7/"
+  ],
+  "fields": [
+    "Quantum Mechanics",
+    "Quantum Information",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "The problem can be formulated precisely using probability measures, lattice Gibbs states, smooth test functions, random distributions and weak convergence of probability laws. A faithful Lean 4 proof must establish the existence of the specified continuum scaling limit and its non-Gaussianity without assuming these conclusions as axioms. Numerical simulations, finite-lattice calculations, critical-exponent estimates and conditional convergence statements alone are insufficient. Specialist review of the formalization is required.",
+  "proposer": "ankitganatra7"
+}
