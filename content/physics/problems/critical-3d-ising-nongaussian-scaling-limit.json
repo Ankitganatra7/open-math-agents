@@ -1,0 +1,26 @@
+{
+  "id": "critical-3d-ising-nongaussian-scaling-limit",
+  "title": "Existence of a Non-Gaussian Scaling Limit for the Critical Three-Dimensional Ising Modely",
+  "statement": "Consider the zero-field ferromagnetic nearest-neighbour Ising model on $\\mathbb Z^3$, at its critical inverse temperature $\\beta_c$, under the infinite-volume critical Gibbs measure.\n\nFor lattice spacing $a>0$, define the random magnetization distribution\n\n$$\\Phi_a(f)=c_a\\sum_{x\\in\\mathbb Z^3}f(ax)\\sigma_x,$$\n\nwhere $\\sigma_x\\in\\{-1,1\\}$ and $f\\in C_c^\\infty(\\mathbb R^3)$.\n\nFix the smooth nonnegative test function\n\n$$f_0(x)=\\begin{cases}\\exp(-1/(1-|x|^2)),&|x|<1,\\\\0,&|x|\\geq1.\\end{cases}$$\n\nChoose the positive normalization constant\n\n$$c_a=\\left[\\operatorname{Var}_{\\beta_c}\\left(\\sum_{x\\in\\mathbb Z^3}f_0(ax)\\sigma_x\\right)\\right]^{-1/2}.$$\n\nProve that the laws of $\\Phi_a$ converge as $a\\downarrow0$ to a nondegenerate, non-Gaussian random distribution $\\Phi$ on $\\mathbb R^3$.\n\nConvergence is required in law in $\\mathcal D'(\\mathbb R^3)$, with its weak distribution topology, against bounded continuous functionals. The limiting law must be independent of the sequence of lattice spacings tending to zero.\n\nNon-Gaussianity must be established for the actual limiting field, for example by exhibiting a test function whose limiting field evaluation has a nonzero fourth cumulant, with the necessary moment convergence justified.\n\nA subsequential limit alone, numerical critical-exponent estimates, or an abstract conformal field theory without a rigorous connection to the specified lattice model does not resolve this problem.\n\nThis is a focused existence and non-Gaussianity subproblem of Open Quantum Problems R4. Full conformal covariance and the remaining Euclidean field theory axioms are separate targets.",
+  "why_open": "Duminil-Copin's 2022 survey (arXiv:2208.00864) discusses the unresolved continuum-limit problem for the critical three-dimensional Ising model. Continuity of spontaneous magnetization was established by Aizenman, Duminil-Copin and Sidoravicius, while Aizenman and Duminil-Copin proved Gaussian scaling behaviour in the marginal four-dimensional case. Duminil-Copin and Panis established additional critical two-point function bounds. Recent conformal-bootstrap and renormalization-group results provide precise critical-exponent estimates but do not construct the required lattice scaling limit. The November 2026 result arXiv:2611.16943 concerns low-temperature interfaces, not the critical bulk magnetization field. No complete proof of the specified non-Gaussian full scaling limit was identified.",
+  "references": [
+    "https://arxiv.org/abs/2208.00864",
+    "https://arxiv.org/abs/2112.04248",
+    "https://arxiv.org/abs/1912.07973",
+    "https://arxiv.org/abs/2404.05700",
+    "https://doi.org/10.1007/s00220-014-2093-y",
+    "https://arxiv.org/abs/2309.05797",
+    "https://arxiv.org/abs/2611.16943",
+    "https://doi.org/10.1103/115t-7ybb",
+    "https://open-quantum-problems.vercel.app/p/R4",
+    "https://we-solve.github.io/problems/conformal-field-theory-limit-of-the-critical-three-dimensional-ising-model/"
+  ],
+  "fields": [
+    "Statistical Mechanics",
+    "Mathematical Physics",
+    "Quantum Field Theory"
+  ],
+  "verify": "lean",
+  "verify_note": "The problem can be formulated precisely using probability measures, lattice Gibbs states, smooth test functions, random distributions and weak convergence of probability laws. A faithful Lean 4 proof must establish the existence of the specified continuum scaling limit and its non-Gaussianity without assuming these conclusions as axioms. Numerical simulations, finite-lattice calculations, critical-exponent estimates and conditional convergence statements alone are insufficient. Specialist review of the formalization is required.",
+  "proposer": "ankitganatra7"
+}
