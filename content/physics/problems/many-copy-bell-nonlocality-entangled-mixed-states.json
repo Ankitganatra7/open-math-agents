@@ -1,0 +1,22 @@
+{
+  "id": "many-copy-bell-nonlocality-entangled-mixed-states",
+  "title": "Many-Copy Bell Nonlocality of Every Entangled Mixed State",
+  "statement": "Let $d\\geq2$ be an integer and let $\\rho$ be an entangled mixed density operator on $\\mathbb C^d\\otimes\\mathbb C^d$.\n\nHere entanglement means that $\\rho$ cannot be expressed as a finite convex combination of product density operators.\n\nProve or disprove that there exists a finite integer $n\\geq1$ such that $\\rho^{\\otimes n}$ exhibits Bell nonlocality under collective local measurements.\n\nMore precisely, after grouping Alice's and Bob's subsystems separately, prove the existence of finite nonempty input and output sets $X,Y,A,B$ and local POVMs\n\n$$M_{a|x}\\succeq0,\\qquad \\sum_{a\\in A}M_{a|x}=I_{d^n},$$\n\n$$N_{b|y}\\succeq0,\\qquad \\sum_{b\\in B}N_{b|y}=I_{d^n},$$\n\nsuch that the conditional probability distribution\n\n$$p(a,b|x,y)=\\operatorname{Tr}\\left[\\rho^{\\otimes n}(M_{a|x}\\otimes N_{b|y})\\right]$$\n\ndoes not belong to the local correlation polytope.\n\nThe local correlation polytope is the convex hull of all deterministic behaviours\n\n$$p_{f,g}(a,b|x,y)=\\delta_{a,f(x)}\\delta_{b,g(y)},$$\n\nwhere $f:X\\to A$ and $g:Y\\to B$ range over all deterministic response functions.\n\nEquivalently, determine whether an entangled mixed state exists whose every finite tensor power admits a local hidden-variable model for every finite collection of collective local POVMs.\n\nNo communication between parties, auxiliary shared entangled states, filtering with postselection or network-assisted activation is permitted.\n\nThis is the remaining mixed-state case of Open Quantum Problems N12.",
+  "why_open": "Palazuelos (2012, arXiv:1205.3118) demonstrated superactivation of Bell nonlocality for certain states. Cavalcanti, Acín, Brunner and Vértesi (2013, arXiv:1207.5485) established many-copy nonlocality for states useful for teleportation. Renner, Lobo, Konderak, Augusiak and Acín (arXiv:2604.26605, 29 April 2026) reported the stronger property of full nonlocality for sufficiently many copies of arbitrary pure entangled states. These results do not establish the conjecture for arbitrary entangled mixed states. Open Quantum Problems N12 and QIQCOP Zoo continue to identify the general mixed-state problem as open. No complete mathematical or formal Lean resolution was identified in the searches performed.",
+  "references": [
+    "https://arxiv.org/abs/quant-ph/0107045",
+    "https://arxiv.org/abs/1205.3118",
+    "https://arxiv.org/abs/1207.5485",
+    "https://arxiv.org/abs/2604.26605",
+    "https://openquantumproblems.com/p/N12",
+    "https://qiqc-op.com/problem/op_0e0ceaac739b74fd/"
+  ],
+  "fields": [
+    "Quantum Mechanics",
+    "Quantum Information",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "A Lean 4 proof must establish that every entangled mixed bipartite state has a finite tensor power exhibiting Bell nonlocality, or provide an entangled counterexample with a proof of locality for all tensor powers and collective local POVMs. Numerical evidence, postselection and auxiliary entangled states are insufficient.",
+  "proposer": "ankitganatra7"
+}
