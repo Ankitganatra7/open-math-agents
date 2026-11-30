@@ -1,0 +1,21 @@
+{
+  "id": "strong-ruskai-audenaert-qutrit",
+  "title": "Strong Ruskai–Audenaert Conjecture for Qutrit Channels",
+  "statement": "Let $J$ be a positive semidefinite complex $9\\times9$ matrix acting on $\\mathbb{C}^3\\otimes\\mathbb{C}^3$, with $\\operatorname{Tr}_2(J)=I_3$, where $\\operatorname{Tr}_2$ denotes the partial trace over the second tensor factor. Prove or disprove that there exist three positive semidefinite matrices $J_1,J_2,J_3$ satisfying $$J=\\frac{J_1+J_2+J_3}{3},$$ $$\\operatorname{Tr}_2(J_i)=I_3,\\qquad \\operatorname{rank}(J_i)\\leq3$$ for every $i\\in\\{1,2,3\\}$. This is the strong Ruskai–Audenaert conjecture restricted to qutrit-to-qutrit quantum channels.",
+  "why_open": "Kumar and Wolf (arXiv:2607.23066, 2026, Conjecture 1) establish the weak conjecture for qutrit channels and the strong conjecture for certain classes of channels. Their results do not establish the equal-weight decomposition for arbitrary qutrit-to-qutrit channels. No subsequent general resolution was identified in the literature search.",
+  "references": [
+    "https://arxiv.org/abs/2607.23066",
+    "https://arxiv.org/abs/0708.1902"
+  ],
+  "fields": [
+    "Quantum Information",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "The conjecture is a finite-dimensional mathematical statement involving complex matrices, positive semidefiniteness, partial traces and matrix rank. A Lean 4 proof or disproof of a faithfully formalized and reviewed statement would settle the proposed question.",
+  "authors": [
+    "M. Beth Ruskai",
+    "Koenraad Audenaert"
+  ],
+  "proposer": "ankitganatra7"
+}
