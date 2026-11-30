@@ -1,0 +1,31 @@
+{
+  "id": "three-qubit-magic-purity-threshold",
+  "title": "Sharp Purity Threshold for Three-Qubit Stabilizer States",
+  "statement": "Let $\\mathcal H=(\\mathbb C^2)^{\\otimes3}\\cong\\mathbb C^8$.\n\nLet $\\mathcal S_3$ denote the finite set of rank-one projectors onto pure three-qubit stabilizer states. A pure stabilizer state is the unique simultaneous $+1$ eigenstate of three independent commuting Hermitian Pauli operators, whose generated group does not contain $-I$.\n\nDefine the stabilizer polytope by\n\n$$\\mathrm{STAB}_3=\\operatorname{conv}(\\mathcal S_3).$$\n\nProve or disprove that every density matrix $\\rho\\in M_8(\\mathbb C)$ satisfying\n\n$$\\rho=\\rho^\\dagger,\\qquad \\rho\\succeq0,\\qquad \\operatorname{Tr}(\\rho)=1,$$\n\nand\n\n$$\\operatorname{Tr}(\\rho^2)\\leq\\frac{2}{15}$$\n\nbelongs to $\\mathrm{STAB}_3$.\n\nExplicitly, prove the existence of nonnegative real coefficients $p_S$, indexed by $S\\in\\mathcal S_3$, such that\n\n$$\\sum_{S\\in\\mathcal S_3}p_S=1,\\qquad \\rho=\\sum_{S\\in\\mathcal S_3}p_SS.$$\n\nEquivalently, determine whether the Hilbert-Schmidt inradius of the three-qubit stabilizer polytope, centered at $I_8/8$, equals\n\n$$r_3=\\frac{1}{\\sqrt{120}}.$$\n\nThis is the three-qubit case of Conjecture 1 in Liu, Haug, Ye, Liu and Roth, arXiv:2512.16777. The matching upper bound follows from their Theorem 5.",
+  "why_open": "Conjecture 1 of Liu, Haug, Ye, Liu and Roth predicts the exact minimum-purity boundary for multiqubit magic. The original paper verifies the one- and two-qubit cases through facet enumeration and reports numerical evidence for larger systems. Liu and Liu (arXiv:2609.03944v3, 5 November 2026) establish a general lower bound with constant approximately 0.458327 instead of the conjectured 0.5. Wang (29 November 2026) reports a further uniform improvement to a constant greater than 0.484618. However, this result does not establish the exact three-qubit threshold, and its Lean formalization covers only the abstract recursion under stated compression assumptions. Open Quantum Problems E29 explicitly identifies the three-qubit case as a remaining research target. No complete resolution of the exact three-qubit threshold was identified in the literature and repository searches.",
+  "references": [
+    "https://arxiv.org/abs/2512.16777",
+    "https://doi.org/10.1103/rcpf-8nh9",
+    "https://arxiv.org/abs/2609.03944",
+    "https://arxiv.org/abs/2602.22336",
+    "https://arxiv.org/abs/1807.10296",
+    "https://open-quantum-problems.vercel.app/p/E29",
+    "https://github.com/vexpaer/justsomepaper/releases/tag/e29-magic-purity-threshold-v1.0.0"
+  ],
+  "fields": [
+    "Quantum Information",
+    "Quantum Mechanics",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "This problem is an exact finite-dimensional mathematical assertion concerning complex matrices, positive semidefiniteness, Pauli operators, finite convex combinations and a rational purity threshold. A faithful Lean 4 proof of the universal statement, or a formally verified counterexample outside the stabilizer polytope satisfying the purity bound, would resolve the specified three-qubit case. Certified facet inequalities and exact rational or algebraic certificates may be used within the formal proof. Numerical evidence or a strictly weaker purity bound alone does not settle the problem.",
+  "authors": [
+    "Zhenhuan Liu",
+    "Tobias Haug",
+    "Qi Ye",
+    "Zi-Wen Liu",
+    "Ingo Roth"
+  ],
+  "year": 2025,
+  "proposer": "ankitganatra7"
+}
