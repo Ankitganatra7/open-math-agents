@@ -1,0 +1,29 @@
+{
+  "id": "one-bit-simulation-partially-entangled-qubits",
+  "title": "One-Bit Classical Simulation of Intermediately Entangled Two-Qubit States",
+  "statement": "Let $p\\in(1/2,1)$ and define the pure two-qubit state\n\n$$|\\psi_p\\rangle=\\sqrt{p}|00\\rangle+\\sqrt{1-p}|11\\rangle.$$\n\nDefine\n\n$$h(p)=\\frac{2p(1-p)}{2p-1}\\ln\\left(\\frac{p}{1-p}\\right)+2(1-p).$$\n\nRestrict attention to parameters satisfying $h(p)\\gt1$.\n\nFor arbitrary unit Bloch vectors $x,y\\in S^2$ and outcomes $a,b\\in\\{-1,+1\\}$, define\n\n$$Q_p(a,b|x,y)=\\frac14\\left[1+a(2p-1)x_z+b(2p-1)y_z+ab\\,x^{\\mathsf T}T_p y\\right],$$\n\nwhere\n\n$$T_p=\\operatorname{diag}(2\\sqrt{p(1-p)},-2\\sqrt{p(1-p)},1).$$\n\nProve or disprove that for every admissible parameter $p$ there exists a probability space $(\\Omega,\\mathcal F,\\mu)$ and response functions\n\n$$A:S^2\\times\\Omega\\to\\{-1,+1\\},$$\n\n$$m:S^2\\times\\Omega\\to\\{0,1\\},$$\n\n$$B:S^2\\times\\{0,1\\}\\times\\Omega\\to\\{-1,+1\\},$$\n\nmeasurable in the random variable for each fixed measurement setting, such that\n\n$$Q_p(a,b|x,y)=\\int_\\Omega \\mathbf{1}_{\\{A(x,\\lambda)=a\\}}\\mathbf{1}_{\\{B(y,m(x,\\lambda),\\lambda)=b\\}}\\,d\\mu(\\lambda)$$\n\nfor all measurement settings and outcomes.\n\nShared randomness must be independent of the measurement inputs. Alice may send Bob only one classical bit. Additional communication, postselection, shared entanglement and nonsignalling boxes are prohibited.\n\nA negative resolution may be established through a finite measurement probability table outside the convex hull of deterministic one-bit strategies.\n\nThis is the remaining intermediate-entanglement case of Open Quantum Problems N18.",
+  "why_open": "Toner and Bacon (2003) established exact one-bit simulation for maximally entangled qubits. Renner and Quintino (arXiv:2207.12457, published in 2023) constructed a universal one-trit protocol and a one-bit protocol whenever h(p) is at most one. Sidajaya et al. (arXiv:2305.19935) provided numerical and semianalytical evidence beyond this range, but not a universal exact proof. Recent work on higher-dimensional simulation and finite nonsignalling resources does not resolve the remaining one-bit qubit question. Open Quantum Problems N18 and QIQCOP Zoo continue to classify the intermediate-entanglement case as unresolved.",
+  "references": [
+    "https://arxiv.org/abs/quant-ph/0702021",
+    "https://arxiv.org/abs/quant-ph/0304076",
+    "https://arxiv.org/abs/2207.12457",
+    "https://doi.org/10.22331/q-2023-10-24-1149",
+    "https://arxiv.org/abs/2305.19935",
+    "https://doi.org/10.22331/q-2023-10-24-1150",
+    "https://arxiv.org/abs/2610.32319",
+    "https://openquantumproblems.com/p/N18",
+    "https://qiqc-op.com/problem/op_64db785888803dd3/"
+  ],
+  "fields": [
+    "Quantum Mechanics",
+    "Quantum Information",
+    "Mathematical Physics"
+  ],
+  "verify": "lean",
+  "verify_note": "A Lean 4 proof must establish an exact one-bit simulation for every admissible parameter and all projective measurement directions, or certify a counterexample, for example through a finite-setting separating inequality valid for every deterministic one-bit strategy. Numerical approximation, additional communication and nonsignalling resources do not settle the problem.",
+  "authors": [
+    "Nicolas Gisin"
+  ],
+  "year": 2007,
+  "proposer": "ankitganatra7"
+}
